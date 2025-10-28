@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+            // let password="";
+            //   while(password!== "12345")
+            //   {
+            //      password= prompt("Enter a password");
+            //   }
+            //   console.log("Access granted !");
+
+              // count down timers
+            //    let count =10;
+            //     while(count>=0)
+            //     {
+            //          console.log(count);
+            //          count--;
+                     
+            //     }
+            //     console.log("Times up !");
+
+             //login attempts
+              let attempts = 0;
+              let loogedIn= false;
+                
+                  while(attempts<3 && !loogedIn)
+                  {
+                     let user=  prompt("Enter username");
+                      let pass= prompt("Enter password");
+                        if(user === "admin" && pass=== "12345")
+                        {
+                             console.log("login successful");
+                             loogedIn= true;
+                        }
+                        else
+                        {
+                        console.log("Incorrect try again !");
+                    attempts++;
+                        }
+                        
+                  }
+                  if(!loogedIn)
+                    console.log("Account logged after 3 attempts");
+                    
+                
+              
+     </script>
+</body>
+</html>
